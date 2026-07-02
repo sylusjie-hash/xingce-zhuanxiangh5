@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1200" viewBox="0 0 375 1200">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #182233; }
+      .muted { fill: #718095; }
+      .tiny { font-size: 9px; }
+      .small { font-size: 10px; }
+      .body { font-size: 11px; }
+      .label { font-size: 12px; font-weight: 700; }
+      .title { font-size: 13px; font-weight: 900; }
+      .h1 { font-size: 16px; font-weight: 900; }
+      .blue { fill: #2868e8; }
+      .red { fill: #df5260; }
+      .green { fill: #1fa980; }
+      .amber { fill: #d98b11; }
+      .gray { fill: #8a96a8; }
+      .white { fill: #fff; }
+      .card { fill: #fff; stroke: #e3e9f2; stroke-width: 1; }
+      .soft { fill: #f6f8fb; }
+      .line { stroke: #dbe2ed; stroke-width: 1; }
+      .bar-bg { fill: #cfd8e7; }
+      .shadow { filter: drop-shadow(0 6px 12px rgba(24, 34, 51, .07)); }
+    </style>
+    <linearGradient id="hero" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eaf2ff"/>
+      <stop offset=".55" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="trend" x1="0" x2="1">
+      <stop offset="0" stop-color="#2868e8"/>
+      <stop offset="1" stop-color="#1fa980"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="375" height="1200" fill="#f4f7fb"/>
+
+  <g transform="translate(9 6)">
+    <rect x="0" y="0" width="357" height="1186" rx="0" fill="#f4f7fb"/>
+
+    <!-- Topbar -->
+    <g transform="translate(0 0)">
+      <rect x="0" y="2" width="32" height="32" rx="8" fill="transparent"/>
+      <path d="M19 10 L12 18 L19 26" fill="none" stroke="#536174" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="178.5" y="16" text-anchor="middle" class="h1">行测能力报告</text>
+      <text x="178.5" y="31" text-anchor="middle" class="tiny muted">目标考试：2027 湖南省考</text>
+      <circle cx="340" cy="18" r="14" fill="transparent"/>
+      <path d="M337 24 H345 M339 24 C339 27 343 27 343 24 M334 21 C336 19 336 16 336 14 C336 10 339 8 341 8 C343 8 346 10 346 14 C346 16 346 19 348 21 Z" fill="none" stroke="#536174" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Hero -->
+    <g transform="translate(0 39)" class="shadow">
+      <rect width="357" height="95" rx="8" fill="url(#hero)" stroke="#e3e9f2"/>
+      <circle cx="47" cy="48" r="37" fill="#fff" stroke="#dbe8ff" stroke-width="6"/>
+      <path d="M47 11 A37 37 0 0 1 84 48" fill="none" stroke="#2868e8" stroke-width="6" stroke-linecap="round"/>
+      <text x="47" y="35" text-anchor="middle" class="tiny muted">当前预测分</text>
+      <text x="47" y="60" text-anchor="middle" style="font-size:25px;font-weight:950;fill:#2868e8">63</text>
+      <text x="47" y="74" text-anchor="middle" class="tiny muted">/100</text>
+      <g transform="translate(86 10)">
+        <rect x="0" y="0" width="78" height="32" rx="6" class="soft"/>
+        <text x="8" y="12" class="tiny muted">目标分</text>
+        <text x="8" y="25" class="body blue" font-weight="900">78</text>
+        <rect x="84" y="0" width="78" height="32" rx="6" class="soft"/>
+        <text x="92" y="12" class="tiny muted">距离目标</text>
+        <text x="92" y="25" class="body red" font-weight="900">差 15 分</text>
+        <rect x="168" y="0" width="78" height="32" rx="6" class="soft"/>
+        <text x="176" y="12" class="tiny muted">可信度</text>
+        <text x="176" y="25" class="body blue" font-weight="900">中</text>
+        <text x="0" y="54" class="small" fill="#425065">当前主要拖分板块为言语理解、数量关系；资料分析样本不足，</text>
+        <text x="0" y="70" class="small" fill="#425065">建议优先补齐高频薄弱考点。</text>
+      </g>
+    </g>
+
+    <!-- Section gap -->
+    <g transform="translate(0 138)" class="shadow">
+      <rect width="357" height="186" rx="8" class="card"/>
+      <text x="12" y="21" class="title">板块目标差距</text>
+      <text x="345" y="19" text-anchor="end" class="tiny muted">目标正确率 / 我的当前正确率</text>
+      <g transform="translate(10 33)">
+        <g>
+          <rect x="0" y="0" width="164" height="42" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <text x="8" y="16" class="label">言语理解</text><text x="156" y="16" text-anchor="end" class="tiny muted">58% / 82%</text>
+          <rect x="8" y="26" width="132" height="3" rx="2" class="bar-bg"/><rect x="8" y="33" width="93" height="3" rx="2" fill="#df5260"/>
+        </g>
+        <g transform="translate(173 0)">
+          <rect x="0" y="0" width="164" height="42" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <text x="8" y="16" class="label">判断推理</text><text x="156" y="16" text-anchor="end" class="tiny muted">72% / 80%</text>
+          <rect x="8" y="26" width="128" height="3" rx="2" class="bar-bg"/><rect x="8" y="33" width="115" height="3" rx="2" fill="#1fa980"/>
+        </g>
+        <g transform="translate(0 50)">
+          <rect x="0" y="0" width="164" height="42" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <text x="8" y="16" class="label">资料分析</text><text x="156" y="16" text-anchor="end" class="tiny muted">样本不足</text>
+          <rect x="8" y="26" width="125" height="3" rx="2" class="bar-bg"/><rect x="8" y="33" width="13" height="3" rx="2" fill="#8a96a8"/>
+        </g>
+        <g transform="translate(173 50)">
+          <rect x="0" y="0" width="164" height="42" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <text x="8" y="16" class="label">数量关系</text><text x="156" y="16" text-anchor="end" class="tiny muted">42% / 70%</text>
+          <rect x="8" y="26" width="112" height="3" rx="2" class="bar-bg"/><rect x="8" y="33" width="67" height="3" rx="2" fill="#df5260"/>
+        </g>
+        <g transform="translate(0 100)">
+          <rect x="0" y="0" width="164" height="42" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <text x="8" y="16" class="label">常识判断</text><text x="156" y="16" text-anchor="end" class="tiny muted">55% / 68%</text>
+          <rect x="8" y="26" width="109" height="3" rx="2" class="bar-bg"/><rect x="8" y="33" width="88" height="3" rx="2" fill="#df5260"/>
+        </g>
+        <g transform="translate(173 100)">
+          <rect x="0" y="0" width="164" height="42" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <text x="8" y="16" class="label">政治理论</text><text x="156" y="16" text-anchor="end" class="tiny muted">64% / 78%</text>
+          <rect x="8" y="26" width="125" height="3" rx="2" class="bar-bg"/><rect x="8" y="33" width="102" height="3" rx="2" fill="#d98b11"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Ability rank -->
+    <g transform="translate(0 328)" class="shadow">
+      <rect width="357" height="152" rx="8" class="card"/>
+      <text x="12" y="20" class="title">板块能力榜</text>
+      <text x="345" y="18" text-anchor="end" class="tiny muted">稳定 / 拖分 / 样本不足</text>
+      <g transform="translate(10 31)">
+        <g>
+          <rect width="337" height="25" rx="7" fill="#fbfcfe" stroke="#edf1f6"/><rect width="3" height="25" rx="2" fill="#1fa980"/>
+          <text x="10" y="16" class="label">判断推理</text><text x="77" y="16" class="tiny muted">稳定</text>
+          <text x="130" y="10" class="tiny muted" text-anchor="middle">当前</text><text x="130" y="21" class="tiny blue" text-anchor="middle" font-weight="900">72%</text>
+          <text x="184" y="10" class="tiny muted" text-anchor="middle">目标</text><text x="184" y="21" class="tiny blue" text-anchor="middle" font-weight="900">80%</text>
+          <text x="238" y="10" class="tiny muted" text-anchor="middle">贡献</text><text x="238" y="21" class="tiny blue" text-anchor="middle" font-weight="900">16.5分</text>
+          <text x="313" y="16" class="tiny muted" text-anchor="end">44题</text>
+        </g>
+        <g transform="translate(0 30)">
+          <rect width="337" height="25" rx="7" fill="#fbfcfe" stroke="#edf1f6"/><rect width="3" height="25" rx="2" fill="#df5260"/>
+          <text x="10" y="16" class="label">言语理解</text><text x="77" y="16" class="tiny muted">拖分</text>
+          <text x="130" y="10" class="tiny muted" text-anchor="middle">当前</text><text x="130" y="21" class="tiny blue" text-anchor="middle" font-weight="900">58%</text>
+          <text x="184" y="10" class="tiny muted" text-anchor="middle">目标</text><text x="184" y="21" class="tiny blue" text-anchor="middle" font-weight="900">82%</text>
+          <text x="238" y="10" class="tiny muted" text-anchor="middle">贡献</text><text x="238" y="21" class="tiny blue" text-anchor="middle" font-weight="900">10.9分</text>
+          <text x="313" y="16" class="tiny muted" text-anchor="end">50题</text>
+        </g>
+        <g transform="translate(0 60)">
+          <rect width="337" height="25" rx="7" fill="#fbfcfe" stroke="#edf1f6"/><rect width="3" height="25" rx="2" fill="#df5260"/>
+          <text x="10" y="16" class="label">数量关系</text><text x="77" y="16" class="tiny muted">拖分</text>
+          <text x="130" y="10" class="tiny muted" text-anchor="middle">当前</text><text x="130" y="21" class="tiny blue" text-anchor="middle" font-weight="900">42%</text>
+          <text x="184" y="10" class="tiny muted" text-anchor="middle">目标</text><text x="184" y="21" class="tiny blue" text-anchor="middle" font-weight="900">70%</text>
+          <text x="238" y="10" class="tiny muted" text-anchor="middle">贡献</text><text x="238" y="21" class="tiny blue" text-anchor="middle" font-weight="900">6.5分</text>
+          <text x="313" y="16" class="tiny muted" text-anchor="end">20题</text>
+        </g>
+        <g transform="translate(0 90)">
+          <rect width="337" height="25" rx="7" fill="#fbfcfe" stroke="#edf1f6"/><rect width="3" height="25" rx="2" fill="#8a96a8"/>
+          <text x="10" y="16" class="label">资料分析</text><text x="77" y="16" class="tiny muted">样本不足</text>
+          <text x="130" y="10" class="tiny muted" text-anchor="middle">当前</text><text x="130" y="21" class="tiny blue" text-anchor="middle" font-weight="900">--</text>
+          <text x="184" y="10" class="tiny muted" text-anchor="middle">目标</text><text x="184" y="21" class="tiny blue" text-anchor="middle" font-weight="900">78%</text>
+          <text x="238" y="10" class="tiny muted" text-anchor="middle">贡献</text><text x="238" y="21" class="tiny blue" text-anchor="middle" font-weight="900">3.0分</text>
+          <text x="313" y="16" class="tiny muted" text-anchor="end">0题</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Priority -->
+    <g transform="translate(0 484)" class="shadow">
+      <rect width="357" height="139" rx="8" class="card"/>
+      <text x="12" y="20" class="title">最值得优先补的考点</text>
+      <text x="345" y="18" text-anchor="end" class="tiny muted">按提分价值排序</text>
+      <g transform="translate(10 31)">
+        <g>
+          <rect width="337" height="31" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <circle cx="16" cy="15.5" r="10" fill="#df5260"/><text x="16" y="19" text-anchor="middle" class="tiny white" font-weight="900">1</text>
+          <text x="34" y="14" class="label">实词辨析</text><text x="34" y="26" class="tiny muted">目标差距 80% - 0%，高频 6/6</text>
+          <text x="327" y="19" text-anchor="end" class="tiny blue" font-weight="900">建议刷 10 题</text>
+        </g>
+        <g transform="translate(0 36)">
+          <rect width="337" height="31" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <circle cx="16" cy="15.5" r="10" fill="#df5260"/><text x="16" y="19" text-anchor="middle" class="tiny white" font-weight="900">2</text>
+          <text x="34" y="14" class="label">基础方程</text><text x="34" y="26" class="tiny muted">目标差距 70% - 35%，分值权重高</text>
+          <text x="327" y="19" text-anchor="end" class="tiny blue" font-weight="900">专项训练</text>
+        </g>
+        <g transform="translate(0 72)">
+          <rect width="337" height="31" rx="8" fill="#fbfcfe" stroke="#edf1f6"/>
+          <circle cx="16" cy="15.5" r="10" fill="#8a96a8"/><text x="16" y="19" text-anchor="middle" class="tiny white" font-weight="900">3</text>
+          <text x="34" y="14" class="label">比重变化</text><text x="34" y="26" class="tiny muted">样本不足，高频 6/6</text>
+          <text x="327" y="19" text-anchor="end" class="tiny blue" font-weight="900">先刷 8 题</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Map -->
+    <g transform="translate(0 627)" class="shadow">
+      <rect width="357" height="318" rx="8" class="card"/>
+      <text x="12" y="20" class="title">考点图谱</text>
+      <text x="345" y="18" text-anchor="end" class="tiny muted">颜色代表掌握状态</text>
+      <g transform="translate(10 30)">
+        <rect x="0" y="0" width="58" height="20" rx="10" fill="#f2f5f9"/><circle cx="10" cy="10" r="3" fill="#8a96a8"/><text x="18" y="14" class="tiny gray">做题少</text>
+        <rect x="65" y="0" width="46" height="20" rx="10" fill="#fff0f2"/><circle cx="75" cy="10" r="3" fill="#df5260"/><text x="83" y="14" class="tiny red">薄弱</text>
+        <rect x="118" y="0" width="58" height="20" rx="10" fill="#fff7e8"/><circle cx="128" cy="10" r="3" fill="#d98b11"/><text x="136" y="14" class="tiny amber">待突破</text>
+        <rect x="183" y="0" width="46" height="20" rx="10" fill="#e9fbf4"/><circle cx="193" cy="10" r="3" fill="#1fa980"/><text x="201" y="14" class="tiny green">稳定</text>
+      </g>
+      <g transform="translate(10 57)">
+        <rect width="337" height="142" rx="8" fill="#f9fbfe" stroke="#e8edf5"/>
+        <path d="M168 71 L60 30 M168 71 L278 30 M168 71 L280 82 M168 71 L226 118 M168 71 L82 118 M168 71 L58 82" class="line"/>
+        <circle cx="168" cy="71" r="25" fill="#2868e8"/><text x="168" y="76" text-anchor="middle" class="label white">行测</text>
+        <g>
+          <rect x="45" y="18" width="45" height="22" rx="11" fill="#fff8f9" stroke="#df5260"/><text x="67.5" y="33" text-anchor="middle" class="tiny red" font-weight="900">言语</text>
+          <rect x="250" y="18" width="45" height="22" rx="11" fill="#f3fffa" stroke="#1fa980"/><text x="272.5" y="33" text-anchor="middle" class="tiny green" font-weight="900">判断</text>
+          <rect x="270" y="72" width="45" height="22" rx="11" fill="#fff" stroke="#8a96a8"/><text x="292.5" y="87" text-anchor="middle" class="tiny gray" font-weight="900">资料</text>
+          <rect x="210" y="112" width="45" height="22" rx="11" fill="#fff8f9" stroke="#df5260"/><text x="232.5" y="127" text-anchor="middle" class="tiny red" font-weight="900">数量</text>
+          <rect x="65" y="112" width="45" height="22" rx="11" fill="#fff8f9" stroke="#df5260"/><text x="87.5" y="127" text-anchor="middle" class="tiny red" font-weight="900">常识</text>
+          <rect x="30" y="72" width="45" height="22" rx="11" fill="#fffaf0" stroke="#d98b11"/><text x="52.5" y="87" text-anchor="middle" class="tiny amber" font-weight="900">政治</text>
+          <rect x="82" y="52" width="55" height="22" rx="11" fill="#fff8f9" stroke="#df5260"/><text x="109.5" y="67" text-anchor="middle" class="tiny red" font-weight="900">实词辨析</text>
+          <rect x="208" y="86" width="55" height="22" rx="11" fill="#fff8f9" stroke="#df5260"/><text x="235.5" y="101" text-anchor="middle" class="tiny red" font-weight="900">基础方程</text>
+          <rect x="229" y="52" width="55" height="22" rx="11" fill="#8a96a8"/><text x="256.5" y="67" text-anchor="middle" class="tiny white" font-weight="900">比重变化</text>
+        </g>
+      </g>
+      <g transform="translate(10 205)">
+        <rect width="337" height="102" rx="8" fill="#fbfcfe" stroke="#e8edf5"/>
+        <text x="8" y="18" class="label">比重变化</text>
+        <text x="8" y="33" class="tiny muted">行测 &gt; 资料分析 &gt; 比重 &gt; 比重变化</text>
+        <rect x="276" y="8" width="48" height="18" rx="9" fill="#f2f5f9"/><text x="300" y="21" text-anchor="middle" class="tiny gray" font-weight="900">做题少</text>
+        <g transform="translate(8 43)">
+          <text x="0" y="10" class="tiny muted">当前正确率</text><text x="0" y="24" class="tiny blue" font-weight="900">--</text>
+          <text x="55" y="10" class="tiny muted">目标正确率</text><text x="55" y="24" class="tiny blue" font-weight="900">78%</text>
+          <text x="112" y="10" class="tiny muted">做题量</text><text x="112" y="24" class="tiny blue" font-weight="900">0</text>
+          <text x="159" y="10" class="tiny muted">近30天</text><text x="159" y="24" class="tiny blue" font-weight="900">暂无数据</text>
+          <text x="222" y="10" class="tiny muted">考频</text><text x="222" y="24" class="tiny blue" font-weight="900">6/6</text>
+          <text x="268" y="10" class="tiny muted">分值权重</text><text x="268" y="24" class="tiny blue" font-weight="900">高</text>
+        </g>
+        <rect x="8" y="72" width="321" height="24" rx="8" fill="#2868e8"/><text x="168.5" y="88" text-anchor="middle" class="body white" font-weight="900">进入该考点刷题</text>
+      </g>
+    </g>
+
+    <!-- Trends -->
+    <g transform="translate(0 949)" class="shadow">
+      <rect width="357" height="128" rx="8" class="card"/>
+      <text x="12" y="20" class="title">趋势与验证</text>
+      <text x="345" y="18" text-anchor="end" class="tiny muted">完成推荐训练后的状态变化</text>
+      <g transform="translate(12 34)">
+        <text x="0" y="10" class="label">正确率</text><text x="70" y="10" class="tiny muted">52% → 68%</text><rect x="145" y="3" width="178" height="8" rx="4" fill="#eef2f7"/><rect x="145" y="3" width="121" height="8" rx="4" fill="url(#trend)"/>
+        <g transform="translate(0 29)"><text x="0" y="10" class="label">掌握度</text><text x="70" y="10" class="tiny muted">薄弱 → 待突破</text><rect x="145" y="3" width="178" height="8" rx="4" fill="#eef2f7"/><rect x="145" y="3" width="103" height="8" rx="4" fill="url(#trend)"/></g>
+        <g transform="translate(0 58)"><text x="0" y="10" class="label">平均用时</text><text x="70" y="10" class="tiny muted">74秒 → 58秒</text><rect x="145" y="3" width="178" height="8" rx="4" fill="#eef2f7"/><rect x="145" y="3" width="128" height="8" rx="4" fill="url(#trend)"/></g>
+      </g>
+    </g>
+
+    <!-- Fixed action -->
+    <g transform="translate(0 1082)" class="shadow">
+      <rect width="357" height="54" rx="8" fill="#fff" stroke="#dce7f7"/>
+      <text x="12" y="19" class="tiny muted">今日推荐</text>
+      <text x="12" y="36" class="label">先补实词辨析 10 题</text>
+      <rect x="177" y="11" width="70" height="32" rx="8" fill="#edf4ff" stroke="#dbe8ff"/>
+      <text x="212" y="31" text-anchor="middle" class="body blue" font-weight="900">查看错题</text>
+      <rect x="255" y="11" width="91" height="32" rx="8" fill="#2868e8"/>
+      <text x="300.5" y="31" text-anchor="middle" class="body white" font-weight="900">开始推荐训练</text>
+    </g>
+  </g>
+</svg>
